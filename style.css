@@ -1,0 +1,26 @@
+
+body {
+    opacity: 0.95;
+   background-size: cover;
+   background-repeat: no-repeat;
+    background-image: url(nossosconteudos_biomas_amazonia_vocesabia_shutterstock_126689.png);
+    font-family: 'Courier New', Courier, monospace;
+   color: white;
+}
+
+header {
+  background: #0c5608; 
+   padding: 10px;
+   font-family: Arial, sans-serif;
+    display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+
+h1 {
+  font-size: 2em;
+}
